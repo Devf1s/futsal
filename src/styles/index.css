@@ -1,0 +1,19 @@
+@import './normalize.min.css'; /* Normalize CSS */
+@import './fonts.css'; /* Fonts */
+
+/* Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    min-height: 100vh;
+    font-family: 'SportyPro', sans-serif;
+    background: #080a0b;
+}
+
+.container {
+    width: 100%;
+    max-width: 1620px;
+    padding: 0 100px;
+}

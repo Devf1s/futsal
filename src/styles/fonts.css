@@ -1,0 +1,89 @@
+@font-face {
+	font-family: 'Exo';
+	/* IE9 Compat Modes */
+	src: url('../fonts/Exo/Exo-Semibold.eot');
+	/* IE6-IE8 */
+	src: url('../fonts/Exo/Exo-Semibold.eot?#iefix') format('embedded-opentype'),
+		/* Super Modern Browsers */
+		url('../fonts/Exo/Exo-Semibold.woff2') format('woff2'),
+		/* Pretty Modern Browsers */
+		url('../fonts/Exo/Exo-Semibold.woff') format('woff'),
+		/* Safari, Android, iOS */
+		url('../fonts/Exo/Exo-Semibold.ttf') format('truetype'),
+		/* Legacy iOS */
+		url('../fonts/Exo/Exo-Semibold.svg#Exo-Semibold') format('svg');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'ChakraPetch';
+	/* IE9 Compat Modes */
+	src: url('../fonts/ChakraPetch/ChakraPetch-SemiBold.eot');
+	/* IE6-IE8 */
+	src: url('../fonts/ChakraPetch/ChakraPetch-SemiBold.eot?#iefix') format('embedded-opentype'),
+		/* Super Modern Browsers */
+		url('../fonts/ChakraPetch/ChakraPetch-SemiBold.woff2') format('woff2'),
+		/* Pretty Modern Browsers */
+		url('../fonts/ChakraPetch/ChakraPetch-SemiBold.woff') format('woff'),
+		/* Safari, Android, iOS */
+		url('../fonts/ChakraPetch/ChakraPetch-SemiBold.ttf') format('truetype'),
+		/* Legacy iOS */
+		url('../fonts/ChakraPetch/ChakraPetch-SemiBold.svg#ChakraPetch-SemiBold') format('svg');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Rajdhani';
+	/* IE9 Compat Modes */
+	src: url('../fonts/Rajdhani/Rajdhani-SemiBold.eot');
+	/* IE6-IE8 */
+	src: url('../fonts/Rajdhani/Rajdhani-SemiBold.eot?#iefix') format('embedded-opentype'),
+		/* Super Modern Browsers */
+		url('../fonts/Rajdhani/Rajdhani-SemiBold.woff2') format('woff2'),
+		/* Pretty Modern Browsers */
+		url('../fonts/Rajdhani/Rajdhani-SemiBold.woff') format('woff'),
+		/* Safari, Android, iOS */
+		url('../fonts/Rajdhani/Rajdhani-SemiBold.ttf') format('truetype'),
+		/* Legacy iOS */
+		url('../fonts/Rajdhani/Rajdhani-SemiBold.svg#Rajdhani-SemiBold') format('svg');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Rajdhani';
+	/* IE9 Compat Modes */
+	src: url('../fonts/Rajdhani/Rajdhani-Bold.eot');
+	/* IE6-IE8 */
+	src: url('../fonts/Rajdhani/Rajdhani-Bold.eot?#iefix') format('embedded-opentype'),
+		/* Super Modern Browsers */
+		url('../fonts/Rajdhani/Rajdhani-Bold.woff2') format('woff2'),
+		/* Pretty Modern Browsers */
+		url('../fonts/Rajdhani/Rajdhani-Bold.woff') format('woff'),
+		/* Safari, Android, iOS */
+		url('../fonts/Rajdhani/Rajdhani-Bold.ttf') format('truetype'),
+		/* Legacy iOS */
+		url('../fonts/Rajdhani/Rajdhani-Bold.svg#Rajdhani-Bold') format('svg');
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'SportyPro';
+	/* IE9 Compat Modes */
+	src: url('../fonts/SportyPro/SportyPro.eot');
+	/* IE6-IE8 */
+	src: url('../fonts/SportyPro/SportyPro.eot?#iefix') format('embedded-opentype'),
+		/* Super Modern Browsers */
+		url('../fonts/SportyPro/SportyPro.woff2') format('woff2'),
+		/* Pretty Modern Browsers */
+		url('../fonts/SportyPro/SportyPro.woff') format('woff'),
+		/* Safari, Android, iOS */
+		url('../fonts/SportyPro/SportyPro.ttf') format('truetype'),
+		/* Legacy iOS */
+		url('../fonts/SportyPro/SportyPro.svg#SportyPro') format('svg');
+	font-weight: 500;
+	font-style: normal;
+}
